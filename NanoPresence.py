@@ -5,7 +5,7 @@ import subprocess
 from tkinter import E
 from pypresence import Presence
 
-APP_ID = "941253431836934164"
+APP_ID = "1582256726986719375"
 
 while True: # start the handshake loop!
     try:
