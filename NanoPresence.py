@@ -2,7 +2,6 @@
 
 import time
 import subprocess
-from tkinter import E
 from pypresence import Presence
 
 APP_ID = "1582256726986719375"
